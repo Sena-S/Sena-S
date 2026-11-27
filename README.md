@@ -3,7 +3,7 @@
 Undergraduate student in **Applied Physics** at **Hokkaido University**.
 I am interested in non-trivial phenomena and universal mathematical structures in nature.
 
-🌐 [**Website**](https://Sena-S.github.io)
+🌐 [**Website**](https://sena-s.github.io)
 
 ---
 
