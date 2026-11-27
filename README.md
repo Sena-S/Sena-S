@@ -20,10 +20,10 @@ I am interested in non-trivial phenomena and universal mathematical structures i
 - **2021–24** Ritsumeikan Keisho High School
 - **2018–21** Ritsumeikan Keisho Junior High School
 
-## 🤖 FIRST® and FIRST Global
-- **2025** FIRST Global Challenge, Panama City — Mentor, Team Japan
+## 🤖 FIRST® and FIRST® Global
+- **2025** FIRST® Global Challenge, Panama City — Mentor, Team Japan
 - **2024** FRC Hawaii Regional — Member and Mentor, FRC Team 8853
-- **2022** FIRST Global Challenge, Geneva — Captain, Team Japan
-- **2022** FIRST Championship, Houston — Captain, FRC Team 8853
+- **2022** FIRST® Global Challenge, Geneva — Captain, Team Japan
+- **2022** FIRST® Championship, Houston — Captain, FRC Team 8853
 - **2022** FRC Hawaii Regional — Captain, FRC Team 8853 / Rookie All Star Award, Regional Finalist
-- **2019** FIRST LEGO League Open International, Izmir — Member, FLL Team North Japan / Innovative Solution Award (1st), HSBC Special Award
+- **2019** FIRST® LEGO® League Open International, Izmir — Member, FLL Team North Japan / Innovative Solution Award (1st), HSBC Special Award
